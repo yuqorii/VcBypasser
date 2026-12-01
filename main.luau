@@ -246,6 +246,12 @@ local Bypass = function()
         VoiceChatInternal.PublishPause(VoiceChatInternal, Objects.Muted)
     end)
 
+    pcall(function()
+        if game:GetService("CoreGui").TopBarApp.TopBarApp.UnibarLeftFrame.StackedElements.Padding then
+            game:GetService("CoreGui").TopBarApp.TopBarApp.UnibarLeftFrame.StackedElements.Padding.PaddingLeft = UDim.new(0, 50)
+        end
+    end)
+
     start()
     print("Finished...")
 end
